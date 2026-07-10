@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saithui — Feather Motion Hero</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<section class="hero" id="hero">
+  <div class="bg-image"></div>
+  <div class="bg-veil"></div>
+  <div class="grain"></div>
+  <div class="stars" id="starField"></div>
+
+  <nav class="nav">
+    <div class="brand">
+      <div class="brand-mark"></div>
+      SAITHUI
+    </div>
+    <ul class="nav-links">
+      <li>Work</li>
+      <li>Components</li>
+      <li>Courses</li>
+      <li>About</li>
+    </ul>
+    <button class="nav-cta">Get in touch</button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-links">
+      <li style="--i:0">Work</li>
+      <li style="--i:1">Components</li>
+      <li style="--i:2">Courses</li>
+      <li style="--i:3">About</li>
+    </ul>
+    <button class="nav-cta mobile-cta">Get in touch</button>
+  </div>
+
+  <div class="content">
+    <div class="content-inner">
+      <div class="eyebrow">
+        <span class="dot"></span>
+        CRAFTED MOTION &amp; INTERFACE DESIGN
+      </div>
+
+      <h1 class="headline">
+        <span class="word">Design</span>
+        <span class="word">that</span>
+        <span class="word grad">moves like a feather.</span>
+      </h1>
+
+      <p class="subtext">
+        Saithui builds premium interfaces, motion systems, and 3D experiences
+        for brands that refuse to look ordinary — light as a whisper,
+        precise as code.
+      </p>
+
+      <div class="cta-row">
+        <button class="btn-primary"><span>Start a project</span></button>
+        <button class="btn-ghost">
+          View work
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </button>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat-item">
+          <span class="stat-num">120+</span>
+          <span class="stat-label">COMPONENTS SHIPPED</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">40+</span>
+          <span class="stat-label">3D EXPERIENCES</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">CLIENT SATISFACTION</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <div class="line"></div>
+    <span>SCROLL</span>
+  </div>
+</section>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
